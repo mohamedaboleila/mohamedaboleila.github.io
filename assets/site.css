@@ -181,6 +181,12 @@ a.mb-wa:hover { background: #1ebe5b; }
   .mb-nav { flex-wrap: wrap; row-gap: 0; }
   .mb-nav nav { order: 3; width: 100%; flex-wrap: wrap; justify-content: center; gap: 0 14px; font-size: 17px; border-top: 1px solid #eae6e7; }
 }
+.mb-video { width: 100%; max-width: 360px; aspect-ratio: 9/16; background: #1f385f; display: block; margin: 8px auto; }
+.mb-vgrid { display: grid; gap: 20px; padding: 16px 20px 36px; grid-template-columns: 1fr; }
+.mb-vcard { background: #f6f2e9; padding: 14px; display: grid; gap: 8px; align-content: start; }
+.mb-vcard img { width: 100%; max-width: 260px; aspect-ratio: 9/16; object-fit: cover; margin: 0 auto; display: block; }
+.mb-vcard h2 { font-size: 22px; margin: 0; } .mb-vcard h2 a { color: #1f385f; } .mb-vcard p { margin: 0; font-size: 17px; }
+@media (min-width: 900px) { .mb-vgrid { grid-template-columns: repeat(3, 1fr); padding-inline: 6vw; } }
 
 a.mb-wa{position:fixed}
 
