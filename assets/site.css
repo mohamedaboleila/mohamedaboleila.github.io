@@ -176,6 +176,11 @@ a.mb-wa:hover { background: #1ebe5b; }
   .mb-root { max-width: 1320px !important; }
   .mb-article { max-width: 980px; }
 }
+.mb-nav nav a { white-space: nowrap; }
+@media (max-width: 899px) {
+  .mb-nav { flex-wrap: wrap; row-gap: 0; }
+  .mb-nav nav { order: 3; width: 100%; flex-wrap: wrap; justify-content: center; gap: 0 14px; font-size: 17px; border-top: 1px solid #eae6e7; }
+}
 
 a.mb-wa{position:fixed}
 
