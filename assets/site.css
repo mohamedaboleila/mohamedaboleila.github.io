@@ -164,6 +164,18 @@ a.mb-wa:hover { background: #1ebe5b; }
   a.mb-wa { font-size: 17px; }
   .mb-head .mb-btn, .mb-head a.mb-btn { font-size: 16px; padding: 8px 10px; }
 }
+@media (min-width: 900px) {
+  .mb-root { max-width: 1200px !important; }
+  .mb-svc { grid-template-columns: repeat(2, 1fr); gap: 0 48px; padding-block: 24px; }
+  .mb-svc-row { align-content: start; }
+  .mb-article { max-width: 900px; }
+  .mb-wide { max-width: 440px; }
+  .mb-wide img { max-height: 440px; }
+}
+@media (min-width: 1500px) {
+  .mb-root { max-width: 1320px !important; }
+  .mb-article { max-width: 980px; }
+}
 
 a.mb-wa{position:fixed}
 
