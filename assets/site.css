@@ -199,3 +199,13 @@ a.mb-wa{position:fixed}
 .mb-skip{position:absolute;inset-inline-start:8px;top:-60px;background:#1f385f;color:#fff;padding:10px 14px;z-index:99;text-decoration:none}.mb-skip:focus{top:8px}
 .mb-related{padding:8px 20px 24px}.mb-related h2{font-size:22px;color:#1f385f;margin:0 0 8px}.mb-related ul{margin:0 0 10px;padding-inline-start:22px}.mb-related li{margin:6px 0}.mb-related a{color:#1f385f;text-decoration:underline}
 a:focus-visible,button:focus-visible{outline:3px solid #1f385f;outline-offset:2px}
+
+
+/* /videos/: two videos per row on desktop, one per row on phones */
+.mb-vlist{grid-template-columns:minmax(0,1fr)}
+.mb-vitem{min-width:0}
+.mb-vitem iframe.mb-video{width:100%;height:auto;aspect-ratio:16/9;display:block;border:0;border-radius:10px;margin:14px auto 0;background:#000}
+@media (min-width:900px){
+  .mb-vlist{max-width:1120px;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px;row-gap:48px;align-items:start}
+  .mb-vitem h2{font-size:22px;line-height:1.5}
+}
