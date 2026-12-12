@@ -204,7 +204,6 @@ a:focus-visible,button:focus-visible{outline:3px solid #1f385f;outline-offset:2p
 /* /videos/: two videos per row on desktop, one per row on phones */
 .mb-vlist{grid-template-columns:minmax(0,1fr)}
 .mb-vitem{min-width:0}
-.mb-vitem iframe.mb-video{width:100%;height:auto;aspect-ratio:16/9;display:block;border:0;border-radius:10px;margin:14px auto 0;background:#000}
 @media (min-width:900px){
   .mb-vlist{max-width:1120px;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px;row-gap:48px;align-items:start}
   .mb-vitem h2{font-size:22px;line-height:1.5}
