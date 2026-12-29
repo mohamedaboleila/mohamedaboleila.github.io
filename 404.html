@@ -6,11 +6,25 @@
 <title>الموقع اتنقل | د. محمد أبو ليلة</title>
 <link rel="canonical" href="https://drmohamedabolela.github.io/">
 <meta name="robots" content="noindex, nofollow">
-<meta http-equiv="refresh" content="0; url=https://drmohamedabolela.github.io/">
-<script>location.replace("https://drmohamedabolela.github.io/");</script>
+<script>
+(function () {
+  var BASE = "https://drmohamedabolela.github.io";
+  var path = location.pathname.replace(/index\.html$/, "");
+  var target = BASE + path + location.search + location.hash;
+  var done = false;
+  function go(u) { if (done) return; done = true; location.replace(u); }
+  var timer = setTimeout(function () { go(target); }, 2500);
+  try {
+    fetch(BASE + path, { method: "HEAD", mode: "cors", cache: "no-store" })
+      .then(function (r) { clearTimeout(timer); go(r.ok ? target : BASE + "/"); })
+      .catch(function () { clearTimeout(timer); go(target); });
+  } catch (e) { clearTimeout(timer); go(target); }
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=https://drmohamedabolela.github.io/"></noscript>
 </head>
 <body style="font-family:system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;text-align:center;margin:0;padding:20vh 20px;color:#1b2a41">
-<p>الصفحة دي مش موجودة، والموقع اتنقل على العنوان الجديد.</p>
+<p>الموقع اتنقل على العنوان الجديد.</p>
 <p><a href="https://drmohamedabolela.github.io/" style="color:#1b2a41">د. محمد أبو ليلة — الموقع الجديد</a></p>
 </body>
 </html>
